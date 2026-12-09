@@ -1,20 +1,20 @@
 {
-  "name": "mkdocs_with_pdf",
-  "package": "mkdocs-with-pdf",
-  "version": "1.0.0",
-  "title": "مكتبة mkdocs_with_pdf — مكتبة mkdocs_with_pdf للغة APL للغة APL",
-  "description": "مكتبة mkdocs_with_pdf للغة APL. كلمات عربية للغة APL تلف حزمة mkdocs_with_pdf.",
-  "entry": "mkdocs_with_pdf_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "mkdocs-with-pdf"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "mkdocs_with_pdf"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-mkdocs_with_pdf"
+ "name": "mkdocs_with_pdf",
+ "package": "mkdocs-with-pdf",
+ "version": "1.0.0",
+ "title": "مكتبة mkdocs_with_pdf للغة APL",
+ "description": "مكتبة mkdocs_with_pdf للغة APL. كلمات عربية للغة APL تلف حزمة mkdocs_with_pdf.",
+ "entry": "mkdocs_with_pdf_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "mkdocs-with-pdf"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "mkdocs_with_pdf"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-mkdocs_with_pdf"
 }
