@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة mkdocs_with_pdf للغة APL
 
 مكتبة mkdocs_with_pdf للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `mkdocs_with_pdf`.
